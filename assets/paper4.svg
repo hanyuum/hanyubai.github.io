@@ -1,14 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="200" height="136" viewBox="0 0 200 136">
-  <rect width="200" height="136" fill="#ffffff"></rect>
-  
-  <line x1="100" y1="24" x2="100" y2="112" stroke="#d8d7d1" stroke-width="1.5" stroke-dasharray="4 3"></line>
-  <g stroke="#0b4f9c" stroke-width="2" fill="none">
-    <rect x="34" y="52" width="44" height="32" rx="3"></rect>
-    <rect x="122" y="52" width="44" height="32" rx="3" stroke-dasharray="5 3"></rect>
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="136" viewBox="0 0 200 136" role="img">
+  <rect width="200" height="136" fill="#ffffff"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="66" r="34" stroke="#c9c6bf" stroke-width="1.2" stroke-dasharray="3 4"/>
+    <rect x="87" y="57" width="26" height="18" rx="2" stroke="#17365c" stroke-width="1.6"/>
+    <line x1="96" y1="66" x2="104" y2="66" stroke="#17365c" stroke-width="1.4"/>
+    <line x1="100" y1="66" x2="100.0" y2="32.0" stroke="#17365c" stroke-width="1.1" opacity=".45"/>
+    <line x1="100" y1="66" x2="132.3" y2="55.5" stroke="#17365c" stroke-width="1.1" opacity=".45"/>
+    <line x1="100" y1="66" x2="120.0" y2="93.5" stroke="#17365c" stroke-width="1.1" opacity=".45"/>
+    <line x1="100" y1="66" x2="80.0" y2="93.5" stroke="#17365c" stroke-width="1.1" opacity=".45"/>
+    <line x1="100" y1="66" x2="67.7" y2="55.5" stroke="#17365c" stroke-width="1.1" opacity=".45"/>
+    <circle cx="100.0" cy="32.0" r="5" fill="#ffffff" stroke="#17365c" stroke-width="1.6"/>
+    <circle cx="132.3" cy="55.5" r="5" fill="#ffffff" stroke="#17365c" stroke-width="1.6"/>
+    <circle cx="120.0" cy="93.5" r="5" fill="#ffffff" stroke="#17365c" stroke-width="1.6"/>
+    <circle cx="80.0" cy="93.5" r="5" fill="#ffffff" stroke="#17365c" stroke-width="1.6"/>
+    <circle cx="67.7" cy="55.5" r="5" fill="#ffffff" stroke="#17365c" stroke-width="1.6"/>
   </g>
-  <g fill="#0b4f9c">
-    <circle cx="56" cy="40" r="3"></circle><circle cx="56" cy="96" r="3"></circle>
-    <circle cx="144" cy="40" r="3"></circle><circle cx="144" cy="96" r="3"></circle>
-  </g>
-  <line x1="78" y1="68" x2="122" y2="68" stroke="#0b4f9c" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.6"></line>
 </svg>

@@ -1,9 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="200" height="136" viewBox="0 0 200 136">
-  <rect width="200" height="136" fill="#ffffff"></rect>
-  
-  <circle cx="100" cy="68" r="34" fill="none" stroke="#e2e1db" stroke-width="9"></circle>
-  <path d="M100,34 a34,34 0 0,1 29.4,17" fill="none" stroke="#0b4f9c" stroke-width="9" stroke-linecap="round"></path>
-  <path d="M100,102 a34,34 0 0,1 -29.4,-17" fill="none" stroke="#0b4f9c" stroke-width="9" stroke-linecap="round" opacity="0.55"></path>
-  <polygon points="129,45 141,49 133,59" fill="#0b4f9c"></polygon>
-  <polygon points="71,91 59,87 67,77" fill="#0b4f9c" opacity="0.55"></polygon>
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="136" viewBox="0 0 200 136" role="img">
+  <rect width="200" height="136" fill="#ffffff"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="28" y1="22" x2="28" y2="112" stroke="#c9c6bf" stroke-width="1.2"/>
+    <line x1="28" y1="112" x2="178" y2="112" stroke="#c9c6bf" stroke-width="1.2"/>
+    <rect x="48" y="40" width="26" height="72" stroke="#17365c" stroke-width="1.6"/>
+    <rect x="90" y="62" width="26" height="50" stroke="#17365c" stroke-width="1.6" opacity=".72"/>
+    <rect x="132" y="80" width="26" height="32" stroke="#17365c" stroke-width="1.6" opacity=".48"/>
+  </g>
 </svg>

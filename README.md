@@ -1,79 +1,63 @@
-# Hanyu Bai — Personal Website
+# Hanyu Bai — Academic Website
 
-A clean, single-page academic website. Plain HTML + CSS, no build step, no
-frameworks. Edit the text, drop in your images, and push to GitHub Pages.
+Single-page academic site. Plain HTML + CSS + ~30 lines of JS. No build step.
 
 ```
-hanyubai-site/
-├── index.html      ← all the content lives here
-├── styles.css      ← all the styling (colours & fonts at the very top)
-├── assets/
-│   ├── portrait.svg   ← placeholder — replace with your photo
-│   ├── paper.svg      ← placeholder figure used by each publication
-│   └── CV.pdf         ← (add this yourself — see below)
-└── README.md
+index.html   ← all content
+styles.css   ← all styling (colours / fonts / layout in :root at the top)
+assets/
+  portrait.jpg     portrait, 4:5
+  cat/cat1–11.jpg  slideshow photos of Hello Bai, 4:5, 800×1000
+  paper1–8.svg     publication thumbnails, monoline, one ink colour
+  CV.pdf
 ```
 
----
+## Before you publish
 
-## How to edit the content
+Google Scholar and LinkedIn in the sidebar are still `href="#"`.
+Search `TODO` in `index.html`.
 
-Open **`index.html`** in any text editor. It is organised top-to-bottom into
-clearly commented sections:
+## Editing
 
-- **Sidebar** — name, title, affiliation, contact links, and the navigation menu.
-- **About / Research / News / Publications / Education / Experience / Ventures /
-  Honors / Service / Skills / Beyond Research** — one `<section>` each.
+**Keep it short.** The whole page is ~620 words on purpose — a professor
+scanning it should get the point in fifteen seconds. Every time you add a
+sentence, ask what it replaces.
 
-Common edits:
+- **Highlight a keyword** — wrap it in `<span class="kw">…</span>`.
+  One or two per sentence, never more; the colour only works while it is rare.
+- **Add a publication** — copy an `<li class="pub">` block. Numbering is a CSS
+  counter, so you never renumber by hand. Each needs a 200 × 136 thumbnail in
+  `assets/`, stroke-only, one colour, no text.
+- **`chip-alt`** is the maroon award label. Two on the page. Adding a third
+  makes all three worth less.
+- **Add a news item / a row** — copy an `<li>` in `.newslist` or a
+  `<div class="row">`.
+- **Cat slideshow** — drop a photo in `assets/cat/` and add one `<img>` to
+  `#catShow`. The dots and the timer adjust themselves. Change the interval by
+  editing `DELAY` (milliseconds) in the script at the bottom of `index.html`.
+  Crop photos to 4:5 or they will be cropped for you.
+- **Like button** — the tally is stored with `localStorage` under the key
+  `hellobai.likes`, so it is *each visitor's own* count in *their own browser*.
+  Nothing is sent anywhere and no one else can see it. A shared, cross-visitor
+  counter is impossible on plain GitHub Pages: it needs somewhere to write to.
+  If you want a real one, the least work is a hosted counter API or a small
+  serverless function (Cloudflare Workers / Vercel) that the button POSTs to.
 
-- **Change text** — just type over what is there.
-- **Add a publication** — copy one `<article class="pub"> … </article>` block,
-  paste it, and edit the title, authors, venue, and link.
-- **Add a news item / award** — copy one `<div class="row"> … </div>` line.
-- **Add an experience entry** — copy a `<div class="entry"> … </div>` block.
-- **Update your links** — replace the `href="#"` placeholders on Google
-  Scholar / GitHub / LinkedIn with your real URLs.
+## Colours & fonts
 
-## Add your photo
-
-Save your photo into `assets/` (e.g. `portrait.jpg`) and update the sidebar line
-in `index.html`:
-
-```html
-<img class="portrait" src="assets/portrait.jpg" alt="Portrait of Hanyu Bai">
-```
-
-A portrait crop around **3:4** (e.g. 600 × 700 px) looks best.
-
-## Add your CV
-
-Drop your PDF in at `assets/CV.pdf` — the "Curriculum Vitae (PDF)" link already
-points there. (Optionally add small figure thumbnails per paper the same way and
-swap `assets/paper.svg` for them.)
-
-## Change colours & fonts
-
-Open **`styles.css`** — every colour, font, and width knob is at the top inside
-`:root`. For example, to change the link/accent colour, edit one line:
+`styles.css`, `:root`. The whole palette is two accents:
 
 ```css
---accent: #0b4f9c;   /* try #7a1120 (maroon) or #00274c (Michigan blue) */
+--accent: #17365c;   /* ink blue: headings, links, rules, icons */
+--seal:   #8a2b2b;   /* maroon: awards only */
 ```
 
----
+Two fonts: Source Serif 4 for anything you read, Inter for anything you scan,
+IBM Plex Mono for dates and numbers.
 
-## Preview locally
+## Publish
 
-Just double-click `index.html` to open it in your browser. (Everything works
-from the file system; the fonts load from Google Fonts when you are online.)
-
-## Publish free on GitHub Pages
-
-1. Create a new GitHub repository named **`<your-username>.github.io`**.
-2. Upload these files (or `git push`) so `index.html` sits at the repo root.
-3. In the repo, go to **Settings → Pages**, set **Source** to the `main`
-   branch, `/ (root)`, and **Save**.
-4. Your site goes live at `https://<your-username>.github.io` within a minute.
-
-To use a custom domain later, add it under Settings → Pages → Custom domain.
+Push to the `hanyubai.github.io` repo, root of `main`.
+Settings → Pages → Source = `main` / `(root)`.
+Keep `googlecc84573782908441.html` (Search Console verification), and the
+`CNAME` file if you ever add a custom domain.

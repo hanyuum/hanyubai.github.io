@@ -1,24 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="200" height="136" viewBox="0 0 200 136">
-  <rect width="200" height="136" fill="#ffffff"></rect>
-  
-  <g stroke="#c9c8c2" stroke-width="1.5" fill="none">
-    <rect x="40" y="34" width="24" height="16" rx="2"></rect>
-    <rect x="72" y="34" width="24" height="16" rx="2"></rect>
-    <rect x="104" y="34" width="24" height="16" rx="2"></rect>
-    <rect x="136" y="34" width="24" height="16" rx="2"></rect>
-    <rect x="40" y="60" width="24" height="16" rx="2"></rect>
-    <rect x="72" y="60" width="24" height="16" rx="2"></rect>
-    <rect x="104" y="60" width="24" height="16" rx="2"></rect>
-    <rect x="136" y="60" width="24" height="16" rx="2"></rect>
-    <rect x="40" y="86" width="24" height="16" rx="2"></rect>
-    <rect x="72" y="86" width="24" height="16" rx="2"></rect>
-    <rect x="104" y="86" width="24" height="16" rx="2"></rect>
-    <rect x="136" y="86" width="24" height="16" rx="2"></rect>
-  </g>
-  <g fill="#0b4f9c" opacity="0.85">
-    <rect x="72" y="34" width="24" height="16" rx="2"></rect>
-    <rect x="104" y="60" width="24" height="16" rx="2"></rect>
-    <rect x="40" y="86" width="24" height="16" rx="2"></rect>
-    <rect x="136" y="86" width="24" height="16" rx="2"></rect>
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="136" viewBox="0 0 200 136" role="img">
+  <rect width="200" height="136" fill="#ffffff"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="26" y="44" width="46" height="48" rx="3" stroke="#17365c" stroke-width="1.6"/>
+    <line x1="42" y1="38" x2="42" y2="44" stroke="#17365c" stroke-width="1.6"/>
+    <line x1="56" y1="38" x2="56" y2="44" stroke="#17365c" stroke-width="1.6"/>
+    <rect x="128" y="44" width="46" height="48" rx="3" stroke="#17365c" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <line x1="144" y1="38" x2="144" y2="44" stroke="#17365c" stroke-width="1.6" opacity=".6"/>
+    <line x1="158" y1="38" x2="158" y2="44" stroke="#17365c" stroke-width="1.6" opacity=".6"/>
+    <path d="M 80.0 60.0 L 120.0 60.0" stroke="#17365c" stroke-width="1.6" opacity="1"/>
+    <path d="M 113.0 54.0 L 120.0 60.0 L 113.0 66.0" stroke="#17365c" stroke-width="1.6" opacity="1"/>
+    <path d="M 120.0 78.0 L 80.0 78.0" stroke="#17365c" stroke-width="1.6" opacity="0.5"/>
+    <path d="M 87.0 72.0 L 80.0 78.0 L 87.0 84.0" stroke="#17365c" stroke-width="1.6" opacity="0.5"/>
+    <line x1="100" y1="26" x2="100" y2="110" stroke="#c9c6bf" stroke-width="1.1" stroke-dasharray="2 4"/>
   </g>
 </svg>
