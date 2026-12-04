@@ -7,7 +7,7 @@ photos, hand-drawn black figures and icons, and a hand-drawn travel map. Plain H
 index.html   ← all content, plus the SVG sprite (hand-drawn filters + icons)
 styles.css   ← all styling (the few knobs are in :root at the top)
 assets/
-  portrait.jpg     portrait, 4:5 (shown in colour)
+  portrait.jpg     portrait, 4:5
   cat/cat1–11.jpg  slideshow photos of Hello, 4:5, 800×1000
   CV.pdf
 ```

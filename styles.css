@@ -46,11 +46,11 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-o
 /* --- Header ------------------------------------------------------------- */
 .head { display: flex; gap: 30px; align-items: flex-start; }
 .portrait {
-  flex: 0 0 150px; width: 150px;
+  flex: 0 0 180px; width: 180px;
   aspect-ratio: 4 / 5; object-fit: cover;
   border: 1px solid var(--ink); padding: 4px; background: var(--paper);
 }
-.head h1 { margin: 0 0 6px; font-size: 40px; font-weight: 500; line-height: 1.1; letter-spacing: .005em; color: var(--head); }
+.head h1 { margin: -.225em 0 6px; font-size: 40px; font-weight: 500; line-height: 1.1; letter-spacing: .005em; color: var(--head); }
 .role { margin: 0 0 10px; }
 .tagline { margin: 0 0 10px; font-style: italic; color: var(--head); }
 .links { margin: 0; }
@@ -167,8 +167,8 @@ h2 {
   body { font-size: 18px; }
   .wrap { padding: 32px 18px 32px; }
   .head { flex-direction: column; gap: 18px; }
-  .portrait { width: 130px; flex-basis: auto; }
-  .head h1 { font-size: 34px; }
+  .portrait { width: 160px; flex-basis: auto; }
+  .head h1 { margin-top: 0; font-size: 34px; }
   .nav { font-size: 17px; line-height: 1.8; }
   .q { grid-template-columns: 1fr; gap: 6px; }
   .q svg { width: 180px; }

@@ -9,7 +9,7 @@ index.html      all content, the SVG sprite (filters + icons), and two inline
 styles.css      all styling; the few knobs are in :root at the top
 worker/         Cloudflare Worker for a shared like counter — NOT DEPLOYED YET
 assets/
-  portrait.jpg      4:5, 900x1125, shown in colour
+  portrait.jpg      4:5, 560x700, U-M talk photo framed from head to the podium M logo; shown 180px wide
   cat/cat1-11.jpg   slideshow photos of Hello, 4:5, 800x1000, shown in colour
   CV.pdf            linked from the header
   MICDE_resume.pdf  unreferenced leftover; safe to delete
@@ -84,7 +84,7 @@ the filtered group so it stays crisp.
 no cards, no thumbnails, no shadows. Keep the Research paragraph short; the
 detail lives in the lists below it.
 
-**Photos are 4:5.** Anything else gets cropped by CSS, usually badly.
+**Photos:** portrait and cat photos are 4:5, with a thin ink frame. Anything else gets cropped by CSS, usually badly.
 
 ---
 
