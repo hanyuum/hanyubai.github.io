@@ -1,7 +1,11 @@
-# hanyubai.github.io
+# hanyubai.github.io (repo) — live at hanyuum.github.io/hanyubai.github.io
 
 Hanyu Bai's academic homepage. Static site, no build step, no framework.
-Published with GitHub Pages from the root of `main` at https://hanyubai.github.io.
+Published with GitHub Pages from the root of `main` of the repo
+`github.com/hanyuum/hanyubai.github.io`. Because the GitHub account is `hanyuum`,
+the live address is **https://hanyuum.github.io/hanyubai.github.io/** —
+`hanyubai.github.io` is a 404. canonical, og:url, JSON-LD, sitemap and robots
+all use the live address; keep them in step if the repo is ever renamed.
 
 ```
 index.html      all content, the SVG sprite (filters + icons), and two inline
@@ -12,7 +16,7 @@ assets/
   portrait.jpg      4:5, 560x700, U-M talk photo framed from head to the podium M logo; shown 180px wide
   cat/cat1-11.jpg   slideshow photos of Hello, 4:5, 800x1000, shown in colour
   CV.pdf            linked from the header
-  MICDE_resume.pdf  unreferenced leftover; safe to delete
+  (MICDE_resume.pdf  old, unreferenced résumé — removed from the package Dec 2026; delete it from the repo too)
 googlecc84573782908441.html   Google Search Console verification — NEVER DELETE
 ```
 
@@ -102,17 +106,16 @@ detail lives in the lists below it.
     Desiccant-Coated Heat Exchangers on Dehumidification Studies*, Applied
     Thermal Engineering 123318 (2024).
   - Chinese Patent CN 203997968 U (2014).
-- **Don't name the journal P1 is under review at** (Nature Energy). Hanyu asked to drop that note (Dec 2026); P1 shows only the Research Square preprint.
+- **P1 shows only the Research Square preprint.** Don't name the journal it is under review at — Hanyu asked to drop that note (Dec 2026). Everything in this repo, this file included, is public on the live site.
 - **No guestbook.** A private Google-Sheet note form was built and then
   dropped at Hanyu's request (Nov 2026). Don't re-add one unasked.
-- **Links still missing** (shown without a link, never `#`): the U-M ECE news
-  story (2026), the ITEC 2026 paper, and the impedance-reconstruction
-  manuscript.
-- **Stale files may still be in the GitHub repo**: `assets/paper1.svg` …
-  `paper10.svg` (thumbnails from the previous design), and from older
-  versions `index(1).html`, `site-fixes.css`, `assets/paper.svg`,
-  `assets/portrait.svg`, `assets/portrait.svg.jpg`. Nothing references them.
-  Remove them with git if present.
+- **Link still missing** (shown without a link, never `#`): the
+  impedance-reconstruction manuscript [P2]. The ITEC paper and the U-M ECE story
+  are linked (Dec 2026, taken from the CV).
+- **Stale files confirmed live (Dec 2026)** — nothing references them; delete them
+  from the repo (github.dev or git): `assets/paper1.svg` … `paper9.svg`,
+  `assets/paper.svg`, `assets/portrait.svg`, `assets/portrait.svg.jpg`,
+  `index(1).html`, `site-fixes.css`, `assets/MICDE_resume.pdf`.
 
 ---
 

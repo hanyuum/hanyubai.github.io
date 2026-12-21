@@ -16,7 +16,7 @@
 /* Only these origins may call the counter. Add your custom domain here
    if you ever point one at the site. */
 const ALLOWED_ORIGINS = [
-  'https://hanyubai.github.io',
+  'https://hanyuum.github.io',   /* the site lives at hanyuum.github.io/hanyubai.github.io/ */
   'http://localhost:8000',
   'http://127.0.0.1:8000'
 ];

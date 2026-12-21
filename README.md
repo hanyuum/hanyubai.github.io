@@ -84,7 +84,8 @@ One reading face, EB Garamond; Caveat only for handwriting inside figures.
 
 ## Publish
 
-Push to the `hanyubai.github.io` repo, root of `main`.
+Push to the `hanyuum/hanyubai.github.io` repo, root of `main`. Live at
+https://hanyuum.github.io/hanyubai.github.io/.
 Settings → Pages → Source = `main` / `(root)`.
 Keep `googlecc84573782908441.html` (Search Console verification), and the
 `CNAME` file if you ever add a custom domain.
